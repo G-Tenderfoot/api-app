@@ -1,5 +1,7 @@
 # ApiKey Chat
 
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 一个给 Android / HarmonyOS 4.2 使用的 OpenAI API key 聊天 App，同时提供 iOS SwiftUI 源码工程。
 
 功能：
@@ -102,3 +104,9 @@ powershell -ExecutionPolicy Bypass -File .\scripts\test-provider-tools.ps1 -Base
 - 结论 A 表示支持 Responses 内置 `web_search`；结论 B 表示只支持 function calling，需要 App 自己执行搜索；结论 C 表示只能由 App 自己判断是否搜索并外挂搜索 API。
 
 安全说明：这个版本适合个人自用。API key 会用 Android Keystore 加密后保存在本机，但移动端应用仍然不如“手机 App -> 自己后端 -> OpenAI API”的架构安全。
+
+## 开源许可
+
+本项目采用 [Apache License 2.0](LICENSE) 开源。选择 Apache-2.0 是因为它是宽松许可证，适合移动端客户端、二次开发和商业/非商业使用，同时包含明确的专利授权条款。
+
+仓库中 `app/src/main/assets/vendor/` 下的 DOMPurify、KaTeX 和 marked 属于第三方组件，保留其各自许可证与版权声明，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。发布源码包、APK、IPA 或修改版时，请一并保留 `LICENSE`、`NOTICE` 和第三方许可说明。
